@@ -1,3 +1,5 @@
+![](https://github.com/SvenMarcus/deepcore-standalone/blob/master/DeepCore.png)
+
 # Welcome to the DeepCore wiki!
 
 ## Introduction
