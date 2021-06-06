@@ -6,7 +6,7 @@
 - weekly-game-message-service: A plugin that shows a pop up message depending on the amount of produced objects. Demonstrates how to use plugin dependencies.
 - weekly-kuat-flip: Flips the affiliation of Kuat between the Empire and the Rebels every week. 
 - ui-listener: Shows a pop up message when the player clicks the credit filter on the commandbar in galactic mode. Demonstrates the `story_flag` plugin target.
-- statemachine-main: A plugin theat demonstrates how to use the DeepCore state machine. The `DEFAULT.lua` contains a sample for the domain specific language of the state machine.
+- statemachine-main: A plugin theat demonstrates how to use the DeepCore state machine. The `DEFAULT.lua` file contains a sample for the domain specific language of the state machine.
 
 ## Tactical 
 
